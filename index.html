@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ConectaU conecta estudiantes universitarios por intereses, disponibilidad y cercanía.">
+  <meta name="theme-color" content="#f5f6fb">
+  <title>ConectaU | Comunidad universitaria</title>
+  <link rel="icon" type="image/png" href="imagenes/loguito.png">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    .public-logo-image {
+      width: 56px;
+      height: 56px;
+      object-fit: contain;
+      display: block;
+      flex: 0 0 56px;
+      border-radius: 13px;
+    }
+
+    .public-logo {
+      font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -0.7px;
+    }
+  </style>
+  <style>
+
+    .public-about-cards article {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 245px;
+      padding: 30px 26px;
+    }
+
+    .public-about-cards article h3 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      line-height: 1.35;
+      text-align: center;
+    }
+
+    .public-about-cards article p {
+      max-width: 370px;
+      font-size: 14px;
+      line-height: 1.75;
+      text-align: center;
+    }
+
+    .public-about-cards article .about-card-icon {
+      display: none;
+    }
+  </style>
+
+  <style>
+    .public-objectives-grid article {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 190px;
+      padding: 30px 34px;
+      text-align: center;
+    }
+
+    .public-objectives-grid article h3 {
+      margin: 0 0 12px;
+      font-size: 21px;
+      line-height: 1.35;
+      text-align: center;
+    }
+
+    .public-objectives-grid article p {
+      max-width: 470px;
+      margin: 0;
+      color: #777c91;
+      font-size: 15px;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    @media (max-width: 560px) {
+      .public-objectives-grid article {
+        min-height: 160px;
+        padding: 24px 20px;
+      }
+
+      .public-objectives-grid article h3 {
+        font-size: 19px;
+      }
+
+      .public-objectives-grid article p {
+        font-size: 14px;
+      }
+    }
+  </style>
+
+
+  <style>
+    
+    .public-eyebrow,
+    .public-section-kicker {
+      font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.75px;
+    }
+
+    .public-steps article > span,
+    .public-objectives-grid article > span {
+      font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+
+    .public-safety-section .public-section-kicker {
+      font-weight: 600;
+    }
+  </style>
+
+
+  <style>
+    .safety-points > div > span {
+      width: 27px;
+      height: 27px;
+      flex: 0 0 27px;
+      display: grid;
+      place-items: center;
+      border-radius: 0;
+      background: transparent;
+      color: #d0cfe5;
+      font-size: 20px;
+      font-weight: 400;
+    }
+  </style>
+
+
+  <style>
+   
+    .public-hero-trust {
+      gap: 0;
+      font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0;
+    }
+
+    .public-hero-trust .public-trust-avatar {
+      display: none;
+    }
+
+    .public-value-inner > span,
+    .public-value-inner > div {
+      font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0;
+    }
+
+    .public-value-inner > div {
+      color: #555b73;
+    }
+
+    .public-value-inner > div b {
+      display: none;
+    }
+  </style>
+
+
+  <style>
+    /* Logotipos vectoriales oficiales/identificables de redes sociales */
+    .social-brand-icon { width: 24px; height: 24px; flex: 0 0 24px; display: block; object-fit: contain; border-radius: 4px; }
+
+    .social-item {
+      gap: 9px;
+    }
+
+    .social-item > b {
+      display: none;
+    }
+
+    .app-social-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .app-social-item .social-brand-icon { width: 18px; height: 18px; flex-basis: 18px; }
+  </style>
+
+
+  <style>
+    
+    .public-footer .social-list {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .public-footer .social-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      color: #e1e1ef;
+      font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .public-footer .social-brand-icon {
+      width: 34px;
+      height: 34px;
+      flex: 0 0 34px;
+      display: block;
+      object-fit: contain;
+      border-radius: 4px;
+    }
+
+    .public-footer .social-item small,
+    .public-footer .social-item > b {
+      display: none;
+    }
+
+    .public-app-footer .public-app-socials {
+      gap: 18px;
+    }
+
+    .public-app-footer .app-social-item {
+      font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .public-app-footer .app-social-item .social-brand-icon {
+      width: 22px;
+      height: 22px;
+      flex-basis: 22px;
+    }
+
+    @media (max-width: 560px) {
+      .public-footer .social-list {
+        gap: 18px 22px;
+      }
+      .public-footer .social-brand-icon {
+        width: 30px;
+        height: 30px;
+        flex-basis: 30px;
+      }
+    }
+  </style>
+
+  <link rel="stylesheet" href="css/novato.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+  <div id="app" aria-live="polite"></div>
+
+ 
+  <template id="public-header-template">
+    <header class="public-header">
+      <div class="public-header-inner">
+        <a class="public-logo" href="#landing-home" data-action="back-landing" aria-label="ConectaU, inicio">
+          <img src="imagenes/loguito.png" alt="Logo ConectaU" class="public-logo-image"><span>Conecta<span>U</span></span>
+        </a>
+        <button class="public-menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><img src="iconos/menu.svg" alt="" class="ico"></button>
+        <nav class="public-nav" aria-label="Navegación principal">{{NAV_MARKUP}}</nav>
+        <div class="public-auth-actions">{{ACTION_MARKUP}}</div>
+      </div>
+    </header>
+  </template>
+
+  <template id="public-app-footer-template">
+    <footer class="public-app-footer">
+      <div class="public-container public-app-footer-inner">
+        <span>© {{YEAR}} ConectaU · Proyecto académico</span><button type="button" class="link-btn" data-action="a11y-open">Accesibilidad</button>
+      </div>
+    </footer>
+  </template>
+
+  <template id="app-shell-template">
+    <div class="public-site public-app-site">
+      {{PUBLIC_HEADER}}
+      <main class="public-app-main" id="main-content">
+        <div class="content-wrap public-app-content">
+          <div id="app-screen-slot">{{APP_VIEW}}</div>
+          <div class="footer-note"><button type="button" class="link-btn" data-action="a11y-open">Accesibilidad</button></div>
+        </div>
+      </main>
+      {{PUBLIC_FOOTER}}
+    </div>
+  </template>
+
+  <template id="auth-shell-template">
+    <div class="public-site public-auth-site">
+      {{PUBLIC_HEADER}}
+      <main class="auth-public-main">
+        <div class="auth-layout">
+          <section class="auth-brand-panel">
+            <div class="auth-brand-copy">
+              <p class="eyebrow">Tu comunidad universitaria</p>
+              <h1>La universidad se vive mejor <span>en conexión.</span></h1>
+              <p>{{TAGLINE}}</p>
+              <div class="auth-bubbles">
+                <span>Intereses en común</span><span>Horarios compatibles</span><span>Encuentros seguros</span>
+              </div>
+            </div>
+            <div class="auth-brand-footer">ConectaU · Proyecto académico</div>
+          </section>
+          <section class="auth-main"><div class="auth-card">{{AUTH_CONTENT}}</div></section>
+        </div>
+      </main>
+      {{PUBLIC_FOOTER}}
+    </div>
+  </template>
+
+ 
+  <template id="landing-page-template">
+<div class="public-site">
+{{PUBLIC_HEADER}}
+
+      <main>
+        <section class="public-hero" id="landing-home">
+          <div class="public-container public-hero-grid">
+            <div class="public-hero-copy">
+              <p class="public-eyebrow">Una comunidad universitaria más conectada</p>
+              <h1>Tu vida universitaria se disfruta más <em>cuando conectas.</em></h1>
+              <p class="public-hero-lead">ConectaU te ayuda a encontrar estudiantes que comparten tus intereses, coinciden con tus horarios y quieren vivir nuevas experiencias dentro de la universidad.</p>
+              <div class="public-hero-actions">
+                <button class="public-primary" type="button" data-action="register">Crear mi cuenta</button>
+                <a class="public-secondary" href="#quienes-somos">Conoce nuestra propuesta</a>
+              </div>
+              <div class="public-hero-trust"><span>Conecta por intereses, disponibilidad y cercanía.</span></div>
+            </div>
+            <div class="public-hero-visual" aria-label="Espacio para una fotografía de estudiantes compartiendo en la universidad">
+              <div class="public-image-frame hero-image-frame">
+                <img src="imagenes/portada.jpg" alt="Espacio reservado para una fotografía de estudiantes en el campus universitario">
+                <div class="public-image-caption">Personas, intereses y experiencias que conectan.</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="public-value-strip">
+          <div class="public-container public-value-inner">
+            <span>ConectaU reúne tres elementos clave:</span>
+            <div>Intereses compartidos</div>
+            <div>Horarios compatibles</div>
+            <div>Cercanía en el campus</div>
+          </div>
+        </section>
+
+        <section class="public-section" id="quienes-somos">
+          <div class="public-container public-about-grid">
+            <div>
+              <p class="public-section-kicker">Conoce nuestra propuesta</p>
+              <h2>¿Quiénes somos?</h2>
+              <p class="public-section-lead">Somos ConectaU, un proyecto universitario que nace con la idea de hacer más fácil la integración entre estudiantes.</p>
+            </div>
+            <div class="public-about-copy">
+              <p>Sabemos que la etapa universitaria no se trata únicamente de asistir a clases. También es una oportunidad para conocer personas, compartir intereses, formar amistades y participar en nuevas experiencias.</p>
+              <p>Por eso proponemos una plataforma que ayuda a descubrir estudiantes compatibles tomando en cuenta sus gustos, disponibilidad y cercanía dentro del entorno universitario.</p>
+              <p class="public-highlight-line">Queremos que encontrar con quién estudiar, conversar o realizar una actividad sea más sencillo.</p>
+            </div>
+          </div>
+          <div class="public-container public-about-cards">
+            <article><h3>Conexiones auténticas</h3><p>Facilitamos primeros acercamientos a partir de intereses compartidos.</p></article>
+            <article><h3>Tiempo que coincide</h3><p>Consideramos las rutinas y espacios libres de cada estudiante.</p></article>
+            <article><h3>Experiencias compartidas</h3><p>Promovemos actividades y encuentros en espacios del campus.</p></article>
+          </div>
+        </section>
+
+        <section class="public-section public-mission-section" id="mision-vision">
+          <div class="public-container">
+            <div class="public-section-heading">
+              <p class="public-section-kicker">Nuestro propósito</p>
+              <h2>Misión y visión</h2>
+              <p>La razón que impulsa el desarrollo de ConectaU.</p>
+            </div>
+            <div class="public-mission-grid">
+              <article class="public-mission-card mission-card"><p class="public-section-kicker">Misión</p><h3>Acercar a los estudiantes</h3><p>Facilitar la integración universitaria conectando estudiantes según sus intereses, disponibilidad y cercanía, para que puedan construir relaciones y compartir actividades de forma sencilla y segura.</p></article>
+              <article class="public-mission-card vision-card"><p class="public-section-kicker">Visión</p><h3>Una comunidad más unida</h3><p>Ser una plataforma de referencia para fortalecer la vida universitaria, donde cada estudiante tenga más oportunidades de encontrar personas afines y participar en experiencias compartidas.</p></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="public-section" id="objetivos">
+          <div class="public-container">
+            <div class="public-section-heading">
+              <p class="public-section-kicker">Lo que buscamos lograr</p>
+              <h2>Nuestros objetivos</h2>
+              <p>ConectaU se enfoca en necesidades concretas de la experiencia universitaria.</p>
+            </div>
+            <div class="public-objectives-grid">
+              <article>
+                <h3>Facilitar la integración</h3>
+                <p>Ayudamos a los estudiantes, especialmente a quienes recién ingresan, a integrarse y conocer personas de su comunidad universitaria.</p>
+              </article>
+              <article>
+                <h3>Encontrar afinidades</h3>
+                <p>Descubre estudiantes con intereses, pasatiempos y formas de interactuar que coinciden con los tuyos.</p>
+              </article>
+              <article>
+                <h3>Aprovechar el tiempo libre</h3>
+                <p>Identifica horarios libres en común para organizar encuentros y actividades de manera sencilla.</p>
+              </article>
+              <article>
+                <h3>Promover encuentros seguros</h3>
+                <p>Fomentamos reuniones en espacios públicos del campus y brindamos herramientas para cuidar tu privacidad.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="public-section public-features-section" id="que-ofrecemos">
+          <div class="public-container">
+            <div class="public-section-heading">
+              <p class="public-section-kicker">Explora ConectaU</p>
+              <h2>Todo lo que necesitas para conectar.</h2>
+              <p>Selecciona una opción del menú superior para conocer cada parte de la experiencia.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="public-feature-detail" id="public-discover">
+          <div class="public-container feature-detail-grid">
+            <div class="public-image-frame feature-image-frame"><img src="imagenes/descubrir.jpg" alt="Espacio reservado para una imagen de estudiantes descubriendo perfiles compatibles"></div>
+            <div class="feature-detail-copy"><p class="public-section-kicker">Conexiones compatibles</p><h2>Descubrir estudiantes</h2><p>Encuentra estudiantes verificados que comparten tus intereses, tienen actividades en común y pueden coincidir contigo en horarios y zonas del campus.</p><ul><li>Perfiles con intereses compartidos.</li><li>Compatibilidad y motivos de sugerencia.</li><li>Filtros por actividad, interés, estilo y cercanía.</li></ul><button class="public-primary" type="button" data-action="public-module" data-route="discover">Explorar Descubrir</button></div>
+          </div>
+        </section>
+
+        <section class="public-feature-detail feature-detail-tint" id="public-activities">
+          <div class="public-container feature-detail-grid reverse">
+            <div class="public-image-frame feature-image-frame"><img src="imagenes/actividades.jpg" alt="Espacio reservado para una fotografía de actividades entre estudiantes en el campus"></div>
+            <div class="feature-detail-copy"><p class="public-section-kicker">Planes para compartir</p><h2>Actividades universitarias</h2><p>Organiza o encuentra encuentros breves para estudiar, tomar café, conversar o practicar deportes en puntos públicos del campus.</p><ul><li>Consulta actividades, cupos y quiénes se unieron.</li><li>Crea actividades con hora, duración y punto de encuentro.</li><li>Únete y conversa en el chat de grupo de cada actividad.</li></ul><button class="public-primary" type="button" data-action="public-module" data-route="activities">Ver actividades</button></div>
+          </div>
+        </section>
+
+        <section class="public-feature-detail" id="public-chats">
+          <div class="public-container feature-detail-grid">
+            <div class="mini-chat" aria-label="Ejemplo de un chat en ConectaU">
+              <div class="mini-chat-top"><div class="mini-foto">LT</div><div><strong>Lucía Torres</strong><small>Comunicaciones · 6.º ciclo</small></div></div>
+              <div class="mini-chat-body">
+                <div class="msg">hola! vi q tambien estudias para calculo<small>10:02</small></div>
+                <div class="msg yo">sii, mañana es la practica jaja<small>10:04</small></div>
+                <div class="msg">quieres estudiar juntos? yo tengo libre a las 3<small>10:05</small></div>
+                <div class="msg yo">dale, en la biblioteca?<small>10:06</small></div>
+                <div class="msg">ya, ahi nos vemos<small>10:06</small></div>
+              </div>
+              <div class="mini-chat-input"><span>Escribe un mensaje</span><b>Enviar</b></div>
+            </div>
+            <div class="feature-detail-copy"><p class="public-section-kicker">Comunicación cercana</p><h2>Chats y conexiones</h2><p>Cuando una solicitud es aceptada, puedes conversar para romper el hielo y coordinar los detalles de una actividad.</p><p><strong>¿Cómo funciona?</strong></p><ol class="como-chat"><li>Le envías una solicitud de conexión a otro estudiante.</li><li>Si la acepta, se abre un chat solo entre ustedes dos. Si no, no pasa nada: puedes conectar con otras personas.</li><li>Escriben mensajes (máximo 500 caracteres) y pueden enviarse fotos o videos, con una descripción escrita opcional, para ponerse de acuerdo en la hora y el lugar.</li><li>Si alguien te molesta, lo puedes reportar desde el chat.</li></ol><button class="public-primary" type="button" data-action="public-module" data-route="chat">Conocer los chats</button></div>
+          </div>
+        </section>
+
+        <section class="public-feature-detail feature-detail-tint" id="public-profile">
+          <div class="public-container feature-detail-grid reverse">
+            <div class="public-image-frame feature-image-frame"><img src="imagenes/perfil.jpg" alt="Espacio reservado para una imagen del perfil de estudiante de ConectaU"></div>
+            <div class="feature-detail-copy"><p class="public-section-kicker">Tu espacio en la comunidad</p><h2>Tu perfil e intereses</h2><p>Presenta quién eres, qué estudias y qué te gusta hacer. Mantén tu información actualizada y controla qué datos quieres mostrar.</p><ul><li>Datos básicos, carrera y ciclo.</li><li>Intereses, pasatiempos y estilo de interacción.</li><li>Opciones de privacidad para tu información.</li></ul><button class="public-primary" type="button" data-action="public-module" data-route="profile">Conocer mi perfil</button></div>
+          </div>
+        </section>
+
+        <section class="public-section" id="como-funciona-public">
+          <div class="public-container public-how-grid">
+            <div class="public-how-intro">
+              <p class="public-section-kicker">Un comienzo sencillo</p><h2>¿Cómo funciona?</h2>
+              <p>En pocos pasos puedes pasar de buscar compañía a compartir una experiencia universitaria.</p>
+              <button class="public-primary" type="button" data-action="register">Comenzar ahora</button>
+            </div>
+            <div class="public-steps">
+              <article><span>01</span><div><h3>Crea tu perfil</h3><p>Completa tus datos básicos, carrera, intereses y actividades favoritas.</p></div></article>
+              <article><span>02</span><div><h3>Encuentra coincidencias</h3><p>Descubre personas compatibles según gustos, horarios y cercanía.</p></div></article>
+              <article><span>03</span><div><h3>Conecta y comparte</h3><p>Envía una solicitud, conversa y coordina actividades en tu campus.</p></div></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="public-section conectau-plans" id="planes-conectau">
+          <div class="public-container">
+            <div class="public-section-heading">
+              <p class="public-section-kicker">Planes para cada forma de conectar</p>
+              <h2>Elige el plan que acompaña tu vida universitaria.</h2>
+              <p>Empieza gratis y encuentra nuevas formas de compartir dentro de tu comunidad.</p>
+            </div>
+
+            <div class="conectau-plan-grid">
+              <article class="conectau-plan-card">
+                <p class="conectau-plan-name">Esencial</p>
+                <h3>Gratis</h3>
+                <p class="conectau-plan-description">Para comenzar a conocer tu comunidad universitaria.</p>
+                <ul>
+                  <li>Perfil universitario y verificación institucional</li>
+                  <li>Sugerencias de estudiantes compatibles</li>
+                  <li>Acceso a actividades públicas</li>
+                  <li>Chat después de aceptar una conexión</li>
+                </ul>
+                <button class="public-primary conectau-plan-button secondary-plan" type="button" data-action="register">Crear cuenta</button>
+              </article>
+
+              <article class="conectau-plan-card featured-plan">
+                <span class="conectau-plan-label">Más elegido</span>
+                <p class="conectau-plan-name">Conecta Plus</p>
+                <h3><span>S/</span> 9.90 <small>/ mes</small></h3>
+                <p class="conectau-plan-description">Para encontrar personas y actividades con mayor facilidad.</p>
+                <ul>
+                  <li>Todo lo incluido en Esencial</li>
+                  <li>Filtros avanzados por intereses y horarios</li>
+                  <li>Más solicitudes de conexión</li>
+                  <li>Guardar perfiles y actividades favoritas</li>
+                </ul>
+                <button class="public-primary conectau-plan-button" type="button" data-action="register">Conocer Plus</button>
+              </article>
+
+              <article class="conectau-plan-card">
+                <p class="conectau-plan-name">Conecta Premium</p>
+                <h3><span>S/</span> 16.90 <small>/ mes</small></h3>
+                <p class="conectau-plan-description">Para aprovechar al máximo tus oportunidades de conexión.</p>
+                <ul>
+                  <li>Todo lo incluido en Conecta Plus</li>
+                  <li>Mayor visibilidad de tu perfil</li>
+                  <li>Más opciones para crear y difundir actividades</li>
+                  <li>Resumen de tus conexiones y participación</li>
+                </ul>
+                <button class="public-primary conectau-plan-button secondary-plan" type="button" data-action="register">Conocer Premium</button>
+              </article>
+            </div>
+
+            <p class="conectau-plan-note">Precios referenciales propuestos para el modelo de negocio de ConectaU. La contratación y los pagos aún no están habilitados en este prototipo.</p>
+          </div>
+        </section>
+
+        <section class="public-access-section" id="accesibilidad-public" aria-labelledby="access-title">
+          <div class="public-container">
+            <p class="public-section-kicker">Diseño inclusivo</p>
+            <h2 id="access-title">ConectaU se adapta a ti y a tu situación.</h2>
+            <p class="access-intro">Una misma persona puede usar la plataforma en un pasillo con ruido, bajo el sol, caminando con una sola mano o con poco tiempo. Por eso la diseñamos para que siga siendo útil en cada caso.</p>
+            <div class="access-grid">
+              <article><span class="access-num">1</span><h3>Experiencias comparables</h3>
+                <ul><li>Hora, lugar, cupos y participantes siempre están escritos, no solo con colores o íconos.</li><li>Las fotos y videos del chat pueden llevar una descripción visible, para quien no puede verlos o escucharlos.</li><li>Cada archivo se puede descargar si no se puede reproducir.</li><li>Todas las funciones están disponibles para todas las personas: nadie recibe una versión reducida.</li></ul></article>
+              <article><span class="access-num">2</span><h3>Considera tu situación</h3>
+                <ul><li>Texto más grande cuando estás cansado o sin lentes.</li><li>Alto contraste para usarla a pleno sol.</li><li>Botones grandes para usarla caminando o con una sola mano.</li><li>Menos movimiento y avisos que duran más para concentrarte a tu ritmo.</li></ul></article>
+            </div>
+            <button class="public-primary" type="button" data-action="a11y-open">Abrir opciones de accesibilidad</button>
+          </div>
+        </section>
+
+        <section class="public-safety-section" id="seguridad-public">
+          <div class="public-container public-safety-grid">
+            <div><p class="public-section-kicker">Confianza y bienestar</p><h2>Conectar también significa sentirte seguro.</h2><p>La propuesta de ConectaU contempla verificación institucional, controles de privacidad, reportes y puntos de encuentro públicos dentro del campus.</p></div>
+            <div class="safety-points"><div><span><img src="iconos/check.svg" alt="" class="ico"></span><div><strong>Perfiles verificados</strong><small>Acceso pensado para la comunidad universitaria.</small></div></div><div><span><img src="iconos/check.svg" alt="" class="ico"></span><div><strong>Privacidad bajo tu control</strong><small>Decide qué información mostrar y cómo compartir tu ubicación aproximada.</small></div></div><div><span><img src="iconos/check.svg" alt="" class="ico"></span><div><strong>Encuentros en el campus</strong><small>Actividades en puntos públicos y concurridos.</small></div></div></div>
+          </div>
+        </section>
+
+        <section class="public-bottom-cta">
+          <div class="public-container public-bottom-inner"><div><p class="public-section-kicker">Tu comunidad comienza aquí</p><h2>Haz que tu experiencia universitaria tenga más conexiones.</h2><p>Descubre personas y actividades que pueden convertirse en parte de tu día.</p></div><button class="public-primary" type="button" data-action="register">Únete a ConectaU</button></div>
+        </section>
+      </main>
+
+      <footer class="public-footer">
+        <div class="public-container">
+          <div class="public-footer-main">
+            <div class="public-footer-brand"><a class="public-logo" href="#landing-home"><img src="imagenes/loguito.png" alt="Logo ConectaU" class="public-logo-image"><span>Conecta<span>U</span></span></a><p>Conexiones que hacen más cercana la vida universitaria.</p></div>
+            <div class="public-footer-links"><a href="#quienes-somos">Quiénes somos</a><a href="#objetivos">Objetivos</a><a href="#como-funciona-public">Cómo funciona</a><button type="button" data-action="login">Iniciar sesión</button><button type="button" data-action="a11y-open">Accesibilidad</button></div>
+          </div>
+          <div class="public-footer-bottom"><span>© {{YEAR}} ConectaU · Proyecto académico.</span></div>
+        </div>
+      </footer>
+    </div>
+  </template>
+
+  <noscript>ConectaU necesita JavaScript para mostrar sus funcionalidades interactivas.</noscript>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
